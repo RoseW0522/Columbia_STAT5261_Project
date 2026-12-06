@@ -1,0 +1,60 @@
+{
+  "source": "Yahoo Finance adjusted close",
+  "synthetic": false,
+  "assets": [
+    "XLK",
+    "XLF",
+    "XLE",
+    "XLV",
+    "XLY",
+    "XLP",
+    "XLI",
+    "XLU",
+    "XLB",
+    "XLRE"
+  ],
+  "market": "SPY",
+  "observations": 120,
+  "first_return": "2016-12-31",
+  "last_return": "2026-11-30",
+  "monthly_RF": 0.00375,
+  "annual_RF": 0.045,
+  "capital": 100000.0,
+  "target_monthly_return": 0.01356997192601175,
+  "seed": 5261,
+  "simulations": 100000,
+  "selected_marginals": {
+    "XLK": "Normal",
+    "XLF": "Student-t",
+    "XLE": "Student-t",
+    "XLV": "Normal",
+    "XLY": "Student-t",
+    "XLP": "Normal",
+    "XLI": "Student-t",
+    "XLU": "Normal",
+    "XLB": "Normal",
+    "XLRE": "Student-t"
+  },
+  "copulas": [
+    "Gaussian",
+    "Clayton",
+    "Frank",
+    "Gumbel",
+    "Student-t"
+  ],
+  "factor_K": 3,
+  "selected_assets": [
+    "XLK",
+    "XLI",
+    "XLE",
+    "XLV",
+    "XLU"
+  ],
+  "representative_replacements": [
+    [
+      "XLY",
+      "XLK"
+    ]
+  ],
+  "reduced_risk_copula": "Gaussian"
+}

@@ -1,0 +1,7 @@
+PCA,threshold,number_of_PCs
+covariance,0.7,2
+covariance,0.8,3
+covariance,0.9,5
+correlation,0.7,2
+correlation,0.8,3
+correlation,0.9,5

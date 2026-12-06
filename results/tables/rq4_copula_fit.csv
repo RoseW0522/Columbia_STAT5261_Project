@@ -1,0 +1,6 @@
+copula,method,theta,df,parameters,log_pseudolikelihood,pseudo_AIC,pseudo_BIC,converged,at_parameter_boundary,lower_tail_dependence,upper_tail_dependence
+Gaussian,maximum pseudo-likelihood,,,45,493.418527,-896.8370541,-771.3999256,True,False,0,0
+Clayton,maximum pseudo-likelihood (exchangeable),0.9065641412,,1,319.3497813,-636.6995626,-633.9120709,True,False,0.4655261415,0
+Frank,maximum pseudo-likelihood (exchangeable),3.492735663,,1,270.2684066,-538.5368132,-535.7493214,True,False,0,0
+Gumbel,maximum pseudo-likelihood (exchangeable),1.485995597,,1,258.7938864,-515.5877728,-512.8002811,True,False,0,0.4056708512
+Student-t,Kendall tau + conditional df pseudo-likelihood,,7.078567454,46,507.183626,-922.3672519,-794.1426318,True,False,0.1916859034,0.1916859034

@@ -1,0 +1,15 @@
+portfolio,method,marginals,confidence,VaR_USD,ES_USD,ES_fractional_USD,strict_tail_count,n
+P0_equal_weight,Historical_exact_simple,Empirical_simple,0.95,5870.276171,9379.709528,9379.709528,6,120
+P0_equal_weight,Historical_exact_simple,Empirical_simple,0.99,9195.38881,11914.4162,13707.63339,2,120
+P1_GMV_short,Historical_exact_simple,Empirical_simple,0.95,3621.45554,5996.878396,5996.878396,6,120
+P1_GMV_short,Historical_exact_simple,Empirical_simple,0.99,7531.632933,8229.549636,8467.299205,2,120
+P2_GMV_long,Historical_exact_simple,Empirical_simple,0.95,5182.902804,7032.354336,7032.354336,6,120
+P2_GMV_long,Historical_exact_simple,Empirical_simple,0.99,7847.895506,7952.589528,8017.872087,2,120
+P3_target_risky_short,Historical_exact_simple,Empirical_simple,0.95,4355.498459,6325.712359,6325.712359,6,120
+P3_target_risky_short,Historical_exact_simple,Empirical_simple,0.99,7604.673309,8534.270933,8900.345026,2,120
+P4_target_risky_long,Historical_exact_simple,Empirical_simple,0.95,6400.956282,7870.921151,7870.921151,6,120
+P4_target_risky_long,Historical_exact_simple,Empirical_simple,0.99,8321.294488,8765.723692,9025.753862,2,120
+P5_target_cash_short,Historical_exact_simple,Empirical_simple,0.95,4038.290636,5811.795799,5811.795799,6,120
+P5_target_cash_short,Historical_exact_simple,Empirical_simple,0.99,6392.074411,6616.534017,6738.449725,2,120
+P6_target_cash_long,Historical_exact_simple,Empirical_simple,0.95,6430.12327,7580.545742,7580.545742,6,120
+P6_target_cash_long,Historical_exact_simple,Empirical_simple,0.99,8199.108881,8587.658015,8774.451911,2,120
