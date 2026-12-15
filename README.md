@@ -146,8 +146,6 @@ Use a fresh output directory for each alternative experiment. The `--demo` optio
 
 The analysis uses sample-based estimates and in-sample portfolio optimization. Historical 99% ES is based on very few tail observations, and simulation does not eliminate parameter uncertainty. The exchangeable Clayton, Frank and Gumbel copulas cannot represent pair-specific dependence. Weighted log returns approximate actual portfolio returns; a historical simple-return sensitivity analysis is provided. Transaction costs, short-sale costs and borrowing spreads are not modeled. The PCA factors are extracted from the same sample and do not establish out-of-sample predictive performance.
 
-The copula simulations implement the joint-distribution and inverse-marginal transformation procedure described in the course assignment using Python rather than the R-specific `mvdc()` and `rMvdc()` functions.
-
 ## 8. Data Source and References
 
 - Yahoo Finance: <https://finance.yahoo.com/>
