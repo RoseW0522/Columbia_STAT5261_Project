@@ -68,23 +68,29 @@ The submitted archive is organized as follows:
 
 ```text
 README.md                       # Project overview and reproduction guide
-├── report.pdf                      # Final report
-├── code/
-│   ├── final_project.py             # Complete RQ1–RQ6 analysis pipeline
-│   ├── requirements.txt             # Python dependencies
-│   └── README.md                    # Detailed implementation documentation
-├── data/
-│   ├── monthly_adjusted_prices.csv
-│   ├── monthly_log_returns.csv
-│   └── monthly_simple_returns.csv
-├── tables/                         # 44 analysis CSV files
-│   ├── rq1_*.csv
-│   ├── rq2_*.csv
-│   ├── rq3_*.csv
-│   ├── rq4_*.csv
-│   ├── rq5_*.csv
-│   └── rq6_*.csv
-└── images/                         # 17 supporting figures
+├── STAT5261_Project.pdf                      # Final report
+├── main.py                      # Complete RQ1–RQ6 analysis pipeline
+├── requirements.txt             # Python dependencies
+├── README.md                    # Detailed implementation documentation
+├── results/
+│   ├── data/
+│   │   ├── monthly_adjusted_prices.csv
+│   │   ├── monthly_log_returns.csv
+│   │   └── monthly_simple_returns.csv
+│   ├── tables/                         # 44 analysis CSV files
+│   │   ├── rq1_*.csv
+│   │   ├── rq2_*.csv
+│   │   ├── rq3_*.csv
+│   │   ├── rq4_*.csv
+│   │   ├── rq5_*.csv
+│   │   └── rq6_*.csv
+│   └── images/                         # 17 supporting figures
+│   │   ├── rq1_*.png
+│   │   ├── rq2_*.png
+│   │   ├── rq3_*.png
+│   │   ├── rq4_*.png
+│   │   ├── rq5_*.png
+│   │   └── rq6_*.png
 ```
 
 ## 5. Installation and Reproduction
@@ -100,7 +106,7 @@ python -m pip install -r code/requirements.txt
 ### Reproduce the submitted analysis using the supplied data
 
 ```bash
-python code/final_project.py --prices data/monthly_adjusted_prices.csv --output results_reproduced
+python main.py --prices results/data/monthly_adjusted_prices.csv --output results_reproduced
 ```
 
 This uses the archived adjusted-price dataset instead of downloading new data. The same default simulation size, seed and target-selection rule are used. Minor numerical differences may occur because the supplied CSV uses rounded values and library versions may differ.
@@ -108,7 +114,7 @@ This uses the archived adjusted-price dataset instead of downloading new data. T
 ### Download data and run the full analysis
 
 ```bash
-python code/final_project.py --output results
+python main.py --output results
 ```
 
 Internet access is required for Yahoo Finance retrieval. Adjusted prices may be revised by the provider; use the archived data to reproduce the submitted results as closely as possible.
@@ -146,5 +152,3 @@ The copula simulations implement the joint-distribution and inverse-marginal tra
 
 - Yahoo Finance: <https://finance.yahoo.com/>
 - yfinance documentation: <https://ranaroussi.github.io/yfinance/>
-- Hammou El Barmi, *Final Project: Portfolio Construction, Dependence, and Risk Analysis*, STAT5261, Fall 2026.
-- Course materials on returns, distribution modeling, portfolio selection, CAPM, copulas, factor models, PCA and risk management.
