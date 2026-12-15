@@ -1,6 +1,6 @@
 ## Portfolio Diversification, Dependence, and Tail Risk: An Empirical Analysis of U.S. Sector ETFs
 
-**Author:** Ruisi Wang (rw3190@columbia.edu)  
+**Author:** Group 22 -- Ruisi Wang (rw3190@columbia.edu)  
 **Course:** STAT5261, Fall 2026 — Columbia University  
 **Instructor:** Professor Hammou El Barmi
 
